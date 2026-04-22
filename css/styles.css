@@ -1,0 +1,35 @@
+/* Estilos adicionais para Tânia Modas */
+
+/* Animações de fade-in */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Hover effects */
+.hover-lift:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+}
+
+/* Menu hambúrguer */
+#menu-toggle {
+    transition: transform 0.3s ease;
+}
+
+#menu-toggle.active {
+    transform: rotate(90deg);
+}
+
+/* Responsividade adicional */
+@media (max-width: 768px) {
+    .hero-text {
+        font-size: 2rem;
+    }
+}

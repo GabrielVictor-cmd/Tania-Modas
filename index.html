@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tânia Modas - Estilo e Elegância em Bicas</title>
+    <link rel="shortcut icon" href="assets/tmodaas.jpg" type="image/x-icon">
+    <meta name="description" content="Loja de moda feminina em Bicas - MG. Estilo, elegância e tradição para quem quer se destacar com autenticidade.">
+    <meta name="keywords" content="moda feminina, roupas, Bicas, MG, Tânia Modas">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rosa-claro': '#F8BBD9',
+                        'bege': '#F5F5DC',
+                        'dourado': '#D4AF37',
+                        'rosa-escuro': '#E91E63',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans text-gray-800 bg-white">
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <img src="assets/tmodaas.jpg" alt="Logo Tânia Modas" class="w-12 h-12 rounded-full mx-4">
+            <h1 class="text-2xl font-serif font-bold text-rosa-escuro">Tânia Modas</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#inicio" class="text-gray-700 hover:text-rosa-escuro transition">Início</a>
+                <a href="#sobre" class="text-gray-700 hover:text-rosa-escuro transition">Sobre</a>
+                <a href="coleção.html" class="text-gray-700 hover:text-rosa-escuro transition">Coleção</a>
+                <a href="#avaliacoes" class="text-gray-700 hover:text-rosa-escuro transition">Avaliações</a>
+                <a href="#contato" class="text-gray-700 hover:text-rosa-escuro transition">Contato</a>
+            </nav>
+            
+            <button id="menu-toggle" class="md:hidden text-rosa-escuro">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <nav id="mobile-menu" class="md:hidden bg-white shadow-md hidden">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#inicio" class="block text-gray-700 hover:text-rosa-escuro">Início</a>
+                <a href="#sobre" class="block text-gray-700 hover:text-rosa-escuro">Sobre</a>
+                <a href="coleção.html" class="block text-gray-700 hover:text-rosa-escuro">Coleção</a>
+                <a href="#avaliacoes" class="block text-gray-700 hover:text-rosa-escuro">Avaliações</a>
+                <a href="#contato" class="block text-gray-700 hover:text-rosa-escuro">Contato</a>
+                <a href="https://wa.me/5532987085455" target="_blank" class="block bg-rosa-escuro text-white px-4 py-2 rounded-full text-center">Fale no WhatsApp</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative h-screen bg-cover bg-center flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative text-center text-white px-4">
+            <h2 class="text-4xl md:text-6xl font-serif font-bold mb-4">Estilo, elegância e tradição em cada detalhe</h2>
+            <p class="text-xl md:text-2xl mb-8">Moda feminina para quem quer se destacar com autenticidade</p>
+            <div class="space-x-4">
+                <a href="coleção.html" class="bg-rosa-escuro text-white px-6 py-3 rounded-full hover:bg-rosa-claro transition">Ver coleção</a>
+                <a href="#contato" class="border-2 border-white text-white px-6 py-3 rounded-full hover:bg-white hover:text-rosa-escuro transition">Entrar em contato</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-16 px-4 bg-bege">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h3 class="text-3xl font-serif font-bold text-rosa-escuro mb-8">Sobre a Tânia Modas</h3>
+            <p class="text-lg mb-6">Há anos, a Tânia Modas é referência em moda feminina em Bicas - MG. Oferecemos peças selecionadas com qualidade e estilo, sempre priorizando o atendimento próximo e personalizado para cada cliente. Nossa missão é fazer você se sentir confiante e elegante em qualquer ocasião.</p>
+            <p class="text-lg">Localizada na Rua D Silvério, 20 - Centro, Bicas - MG, estamos prontas para receber você com o melhor da moda feminina.</p>
+        </div>
+    </section>
+
+    <!-- Diferenciais Section -->
+    <section class="py-16 px-4 bg-white">
+        <div class="container mx-auto max-w-6xl">
+            <h3 class="text-3xl font-serif font-bold text-rosa-escuro text-center mb-12">Por que escolher a Tânia Modas?</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center fade-in">
+                    <div class="bg-rosa-claro rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-rosa-escuro" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Atendimento personalizado</h4>
+                    <p>Consultoria individual para encontrar o look perfeito para você.</p>
+                </div>
+                <div class="text-center fade-in">
+                    <div class="bg-rosa-claro rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-rosa-escuro" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Peças selecionadas</h4>
+                    <p>Coleção exclusiva com as últimas tendências da moda feminina.</p>
+                </div>
+                <div class="text-center fade-in">
+                    <div class="bg-rosa-claro rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-rosa-escuro" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Qualidade garantida</h4>
+                    <p>Materiais premium e acabamento impecável em todas as peças.</p>
+                </div>
+                <div class="text-center fade-in">
+                    <div class="bg-rosa-claro rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-rosa-escuro" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Facilidade no pagamento</h4>
+                    <p>Aceitamos cartão de crédito, débito e outras formas convenientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações Section -->
+    <section id="avaliacoes" class="py-16 px-4 bg-bege">
+        <div class="container mx-auto max-w-4xl">
+            <h3 class="text-3xl font-serif font-bold text-rosa-escuro text-center mb-12">O que nossos clientes dizem</h3>
+            <div class="text-center mb-8">
+                <div class="flex justify-center mb-2">
+                    <span class="text-yellow-400 text-2xl">★★★★★</span>
+                </div>
+                <p class="text-lg">Avaliação: 5.0</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md fade-in">
+                    <p class="mb-4">"Atendimento incrível e roupas lindas! Sempre encontro peças únicas aqui."</p>
+                    <p class="font-semibold">- Maria Silva</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md fade-in">
+                    <p class="mb-4">"A Tânia Modas tem o melhor gosto para moda feminina. Recomendo!"</p>
+                    <p class="font-semibold">- Ana Costa</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md fade-in">
+                    <p class="mb-4">"Peças de qualidade e preços justos. Minha loja favorita em Bicas."</p>
+                    <p class="font-semibold">- Carla Santos</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md fade-in">
+                    <p class="mb-4">"Sempre me sinto elegante com as roupas da Tânia. Atendimento top!"</p>
+                    <p class="font-semibold">- Juliana Pereira</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="py-16 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h3 class="text-3xl font-serif font-bold text-rosa-escuro mb-8">Entre em contato</h3>
+            <p class="text-lg mb-8">Estamos prontas para atender você. Fale conosco pelo WhatsApp ou visite nossa loja!</p>
+            <div class="space-y-4 mb-8">
+                <a href="https://wa.me/5532987085455" target="_blank" class="inline-block bg-green-500 text-white px-8 py-4 rounded-full text-xl hover:bg-green-600 transition">Fale no WhatsApp</a>
+                <p class="text-lg">Telefone: (32) 98708-5455</p>
+                <p class="text-lg">Horário: Fecha às 18:30</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Rua+D+Silvério,+20+-+Centro,+Bicas+-+MG" class="inline-block bg-rosa-escuro text-white px-6 py-3 rounded-full hover:bg-rosa-claro transition">Como chegar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h4 class="text-xl font-serif font-bold mb-4">Tânia Modas</h4>
+            <p class="mb-2">Rua D Silvério, 20 - Centro, Bicas - MG</p>
+            <p class="mb-4">Telefone: (32) 98708-5455</p>
+            <p>&copy; 2024 Tânia Modas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante WhatsApp -->
+    <a href="https://wa.me/5532987085455" target="_blank" class="fixed bottom-4 right-4 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition z-50">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+        </svg>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

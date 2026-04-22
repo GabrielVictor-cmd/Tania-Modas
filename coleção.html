@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleção - Tânia Modas</title>
+    <link rel="shortcut icon" href="assets/tmodaas.jpg" type="image/x-icon">
+    <meta name="description" content="Explore nossa coleção de moda feminina em Bicas - MG. Vestidos, blusas e acessórios elegantes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rosa-claro': '#F8BBD9',
+                        'bege': '#F5F5DC',
+                        'dourado': '#D4AF37',
+                        'rosa-escuro': '#E91E63',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans text-gray-800 bg-white">
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <img src="assets/tmodaas.jpg" alt="Logo Tânia Modas" class="w-12 h-12 rounded-full mx-4">
+            <h1 class="text-2xl font-serif font-bold text-rosa-escuro">Tânia Modas</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="index.html#inicio" class="text-gray-700 hover:text-rosa-escuro transition">Início</a>
+                <a href="index.html#sobre" class="text-gray-700 hover:text-rosa-escuro transition">Sobre</a>
+                <a href="coleção.html" class="text-gray-700 hover:text-rosa-escuro transition">Coleção</a>
+                <a href="index.html#avaliacoes" class="text-gray-700 hover:text-rosa-escuro transition">Avaliações</a>
+                <a href="index.html#contato" class="text-gray-700 hover:text-rosa-escuro transition">Contato</a>
+            </nav>
+            
+            <button id="menu-toggle" class="md:hidden text-rosa-escuro">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <nav id="mobile-menu" class="md:hidden bg-white shadow-md hidden">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html#inicio" class="block text-gray-700 hover:text-rosa-escuro">Início</a>
+                <a href="index.html#sobre" class="block text-gray-700 hover:text-rosa-escuro">Sobre</a>
+                <a href="coleção.html" class="block text-gray-700 hover:text-rosa-escuro">Coleção</a>
+                <a href="index.html#avaliacoes" class="block text-gray-700 hover:text-rosa-escuro">Avaliações</a>
+                <a href="index.html#contato" class="block text-gray-700 hover:text-rosa-escuro">Contato</a>
+                <a href="https://wa.me/5532987085455" target="_blank" class="block bg-rosa-escuro text-white px-4 py-2 rounded-full text-center">Fale no WhatsApp</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Coleção Section -->
+    <section class="pt-20 pb-16 px-4 bg-bege">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-3xl font-serif font-bold text-rosa-escuro text-center mb-12">Nossa Coleção</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Item 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in hover-lift">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Vestido elegante rosa" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Vestido Rosa Elegante</h3>
+                        <p class="text-gray-600 mb-4">Vestido midi com detalhes em renda, perfeito para ocasiões especiais.</p>
+                        <p class="text-rosa-escuro font-bold text-lg">R$ 189,90</p>
+                        <a href="https://wa.me/5532987085455?text=Olá, gostaria de saber mais sobre o Vestido Rosa Elegante" target="_blank" class="mt-4 inline-block bg-rosa-escuro text-white px-4 py-2 rounded-full hover:bg-rosa-claro transition">Saiba mais</a>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in hover-lift">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Blusa branca feminina" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Blusa Branca Clássica</h3>
+                        <p class="text-gray-600 mb-4">Blusa de algodão com mangas bufantes, versátil para o dia a dia.</p>
+                        <p class="text-rosa-escuro font-bold text-lg">R$ 79,90</p>
+                        <a href="https://wa.me/5532987085455?text=Olá, gostaria de saber mais sobre a Blusa Branca Clássica" target="_blank" class="mt-4 inline-block bg-rosa-escuro text-white px-4 py-2 rounded-full hover:bg-rosa-claro transition">Saiba mais</a>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in hover-lift">
+                    <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Saia midi preta" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Saia Midi Preta</h3>
+                        <p class="text-gray-600 mb-4">Saia elegante com corte reto, ideal para looks sofisticados.</p>
+                        <p class="text-rosa-escuro font-bold text-lg">R$ 129,90</p>
+                        <a href="https://wa.me/5532987085455?text=Olá, gostaria de saber mais sobre a Saia Midi Preta" target="_blank" class="mt-4 inline-block bg-rosa-escuro text-white px-4 py-2 rounded-full hover:bg-rosa-claro transition">Saiba mais</a>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in hover-lift">
+                    <img src="https://images.unsplash.com/photo-1583195764036-6dc248ac07d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Vestido floral" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Vestido Floral</h3>
+                        <p class="text-gray-600 mb-4">Vestido leve com estampa floral, perfeito para dias ensolarados.</p>
+                        <p class="text-rosa-escuro font-bold text-lg">R$ 159,90</p>
+                        <a href="https://wa.me/5532987085455?text=Olá, gostaria de saber mais sobre o Vestido Floral" target="_blank" class="mt-4 inline-block bg-rosa-escuro text-white px-4 py-2 rounded-full hover:bg-rosa-claro transition">Saiba mais</a>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in hover-lift">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Blazer bege" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Blazer Bege</h3>
+                        <p class="text-gray-600 mb-4">Blazer estruturado em tom bege, essencial para looks profissionais.</p>
+                        <p class="text-rosa-escuro font-bold text-lg">R$ 249,90</p>
+                        <a href="https://wa.me/5532987085455?text=Olá, gostaria de saber mais sobre o Blazer Bege" target="_blank" class="mt-4 inline-block bg-rosa-escuro text-white px-4 py-2 rounded-full hover:bg-rosa-claro transition">Saiba mais</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h4 class="text-xl font-serif font-bold mb-4">Tânia Modas</h4>
+            <p class="mb-2">Rua D Silvério, 20 - Centro, Bicas - MG</p>
+            <p class="mb-4">Telefone: (32) 98708-5455</p>
+            <p>&copy; 2024 Tânia Modas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante WhatsApp -->
+    <a href="https://wa.me/5532987085455" target="_blank" class="fixed bottom-4 right-4 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition z-50">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+        </svg>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
